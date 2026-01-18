@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  
+  <title>Safar Saathi - Explore Destinations</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .destination-card:hover {
+      transform: scale(1.03);
+      transition: all 0.3s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <header class="bg-gradient-to-r from-blue-800 to-indigo-900 text-white p-6 shadow-md">
+    <h1 class="text-4xl font-extrabold text-center">Discover the World's Best Destinations</h1>
+    <nav class="mt-4 text-center">
+      <ul class="flex justify-center space-x-6 text-lg font-medium">
+        <li><a href="index.html" class="hover:text-yellow-300">Home</a></li>
+        <li><a href="Book.html" class="hover:text-yellow-300">Book</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-300">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mt-12 px-6">
+    <section>
+      <h2 class="text-3xl font-bold text-center mb-10">Top Destinations Around the Globe</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        <!-- Destination Cards -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden destination-card">
+          <img src="https://plus.unsplash.com/premium_photo-1661919210043-fd847a58522d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGFyaXN8ZW58MHx8MHx8fDA%3D" alt="Paris" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">Paris, France</h3>
+            <p class="text-gray-600 mt-2">Home to the Eiffel Tower, Louvre, and romantic cafés.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden destination-card">
+          <img src="https://media.istockphoto.com/id/886317156/photo/bamboo-forest-asian-woman-wearing-japanese-traditional-kimono-at-bamboo-forest-in-kyoto-japan.webp?a=1&b=1&s=612x612&w=0&k=20&c=taLqrQD_Kj3Sg90szahDHR7Cobgjd3HldDbjq_lKM7E=" alt="Kyoto" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">Kyoto, Japan</h3>
+            <p class="text-gray-600 mt-2">Temples, cherry blossoms, and traditional tea houses.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden destination-card">
+          <img src="https://media.istockphoto.com/id/653953140/photo/hindu-temple-in-bali.webp?a=1&b=1&s=612x612&w=0&k=20&c=y0y5pwUm-A2wTLtms7iw8Jx0zcvA6NZC4jfu7xmgpXo=" alt="Bali" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">Bali, Indonesia</h3>
+            <p class="text-gray-600 mt-2">Tropical beaches, rice terraces, and serene retreats.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden destination-card">
+          <img src="https://media.istockphoto.com/id/1167975236/photo/the-statue-of-liberty-over-the-scene-of-new-york-cityscape-river-side-which-location-is-lower.webp?a=1&b=1&s=612x612&w=0&k=20&c=YGjmE6DoiytqYUk9CcWXl8bDA3VWGXzxyDT1IB1NUqY=" alt="New York" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">New York, USA</h3>
+            <p class="text-gray-600 mt-2">The city that never sleeps – Times Square, Central Park & more.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden destination-card">
+          <img src="https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGR1YmFpfGVufDB8fDB8fHww" alt="Dubai" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">Dubai, UAE</h3>
+            <p class="text-gray-600 mt-2">Luxury shopping, desert safaris, and the Burj Khalifa skyline.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden destination-card">
+          <img src="https://media.istockphoto.com/id/467865916/photo/kitebarding-near-table-mountain-and-cape-town-in-south-africa.webp?a=1&b=1&s=612x612&w=0&k=20&c=s_yf5VXfSFB3ibQnDQz0NtZmrJ1tJt51uiMIztnB7ig=" alt="Cape Town" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">Cape Town, South Africa</h3>
+            <p class="text-gray-600 mt-2">Table Mountain, beaches, and vibrant culture.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-900 text-white text-center py-6 mt-20">
+    <p>&copy; 2025 Safar Saathi. All rights reserved.</p>
+  </footer>
+</body>
+</html>

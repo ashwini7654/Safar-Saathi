@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Package </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-100 min-h-screen flex items-center justify-center">
+  <div class="bg-zinc-200 p-8 rounded-lg shadow-md w-full max-w-md">
+    <h1 class="text-2xl font-bold text-zinc-700 mb-6 text-center">Select Your Pack</h1>
+    <form>
+      <!-- From Input -->
+      <div class="mb-4">
+        <label for="from" class="block text-sm font-medium text-zinc-600">From</label>
+        <input
+          type="text"
+          id="from"
+          class="w-full mt-1 px-3 py-2 border border-zinc-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-zinc-500 focus:border-zinc-500"
+          placeholder="Receiving Point"
+        />
+      </div>
+
+      <!-- To Input -->
+      <div class="mb-4">
+        <label for="to" class="block text-sm font-medium text-zinc-600">To</label>
+        <input
+          type="text"
+          id="to"
+          class="w-full mt-1 px-3 py-2 border border-zinc-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-zinc-500 focus:border-zinc-500"
+          placeholder="last place visit"
+        />
+      </div>
+
+      <!--Starting Date -->
+      <div class="mb-4">
+        <label for="date" class="block text-sm font-medium text-zinc-600">Start-Date</label>
+        <input
+          type="date"
+          id="date"
+          class="w-full mt-1 px-3 py-2 border border-zinc-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-zinc-500 focus:border-zinc-500"
+          value="2025-05-23"
+        />
+      </div>
+
+      <!-- Ending Date -->
+       <div class="mb-4">
+        <label for="date" class="block text-sm font-medium text-zinc-600">End-Date</label>
+        <input
+          type="date"
+          id="date"
+          class="w-full mt-1 px-3 py-2 border border-zinc-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-zinc-500 focus:border-zinc-500"
+           value="2025-05-23"        />
+      </div>
+
+      <!-- Class Selection -->
+      <div class="mb-4">
+        <label for="class" class="block text-sm font-medium text-zinc-600">Package</label>
+        <select
+          id="class"
+          class="w-full mt-1 px-3 py-2 border border-zinc-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-zinc-500 focus:border-zinc-500"
+        >
+          <option>Ultra Permium</option>
+          <option>Permium</option>
+          <option>General</option>
+          <option>Customisation</option>
+        </select>
+      </div>
+
+      <!-- Concessions -->
+      <div class="mb-6">
+        <label class="block text-sm font-medium text-zinc-600 mb-2">Concessions</label>
+        <div class="space-y-2">
+          <div>
+            <input type="checkbox" id="disability" class="mr-2">
+            <label for="disability" class="text-zinc-600">Person With Disability Concession</label>
+          </div>
+          <div>
+            <input type="checkbox" id="flexible" class="mr-2">
+            <label for="flexible" class="text-zinc-600">Flexible With Date</label>
+          </div>
+          <div>
+            <input type="checkbox" id="berth" class="mr-2">
+            <label for="berth" class="text-zinc-600">Accomadation</label>
+          </div>
+          <div>
+            <input type="checkbox" id="pass" class="mr-2">
+            <label for="pass" class="text-zinc-600">Travel </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="flex justify-between items-center">
+        <button
+          type="submit"
+          class="bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-lg font-medium focus:outline-none focus:ring-2 focus:ring-orange-400"
+        >
+          Search
+        </button>
+        <button
+          type="button"
+          class="bg-zinc-500 hover:bg-zinc-600 text-white px-4 py-2 rounded-lg font-medium focus:outline-none focus:ring-2 focus:ring-zinc-400"
+        >
+          Easy Booking on AskDISHA
+        </button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
